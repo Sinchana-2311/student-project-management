@@ -1,0 +1,19 @@
+{
+  "name": "student-project-management-backend",
+  "version": "1.0.0",
+  "description": "Express.js REST API backend for Student Project Management Platform with Supabase integration",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test src/utils/*.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "multer": "^2.0.0"
+  }
+}
